@@ -19,8 +19,8 @@ Nosso público-alvo é diversificado e abrange vários segmentos da indústria a
 ***
 **Membros do grupo**
 
-> Guilherme Quirino dos Santos - 22221067-6
+> Guilherme Quirino dos Santos - 22.221.067-6
 
-> 
+> Pedro Henrique Almeida Leite - 22.221.003-1
 
-> 
+> Cássio Hideo Okuyama - 11.117.626-9
