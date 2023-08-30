@@ -22,11 +22,11 @@
 
 [+] Avalia a peça recebida e a experiência geral com a Auto Fusion 3D. 
 
-## Auto Fusion 3D
-
-[+] Opera como a empresa de impressão 3D especializada em peças automotivas personalizadas. 
+## Auto Fusion 3D 
 
 [+] Mantém um catálogo de peças pré-fabricadas e prontas para impressão. 
+
+[+] Envia formulário para ser preenchido com as informações da peça personalizadas.
 
 [+] Recebe solicitações de peças personalizadas através de um formulário online. 
 
