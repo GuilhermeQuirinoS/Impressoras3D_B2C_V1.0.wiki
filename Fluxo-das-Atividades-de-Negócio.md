@@ -1,0 +1,1 @@
+![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Atividade_01_v1.drawio.png)
