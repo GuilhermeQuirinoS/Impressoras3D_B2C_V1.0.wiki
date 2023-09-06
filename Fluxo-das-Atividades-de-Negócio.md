@@ -5,4 +5,4 @@
 ![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Prototipagem.png)
 
 ## Processo de Entrega
-![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Entrega.jpg)
+![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Entrega.drawio.png)
