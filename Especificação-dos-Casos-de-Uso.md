@@ -6,8 +6,33 @@
 | Pré-condição | Não há |
 | Pós-condição | O Cliente tem acesso aos dados pessoais |
 | Fluxo Principal |  <p> 1.	O Cliente acessa a página de login do aplicativo <p> 2.	O Sistema informa as opções de acesso <p> 3.	O Cliente informa o nome do usuário e a senha <p> 4.	O Sistema verifica as credenciais apresentadas e concede o acesso ao cliente |
-| Fluxo Alternativo | <p> 3a1. O Cliente acessa a área de cadastro <p> 3a1.1. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.2. Retornar ao passo 3 do fluxo principal <p> <br> <p> 3a2. O Cliente acessa a conta com a própria conta Google <p> 3a2.1. Retornar ao passo 4 do fluxo principal|
-| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.1 Retornar ao passo 4 do fluxo principal <p> <br> <p> 4e1.2. O Cliente continua informando as credenciais erradas <p> 4e1.2.1. O Sistema apresenta uma etapa de verificação humana ao cliente|
+| Fluxo Alternativo | <p> 3a1. O Cliente acessa a área de cadastro <p> 3a1.1. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.2. Retornar ao passo 3 do fluxo principal <p> <br> <p> 3a2. O Cliente acessa a conta com a própria conta Google <p> 3a2.1. Retornar ao passo 4 do fluxo principal |
+| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.1 Retornar ao passo 4 do fluxo principal <p> <br> <p> 4e1.2. O Cliente continua informando as credenciais erradas <p> 4e1.2.1. O Sistema apresenta uma etapa de verificação humana ao cliente |
+
+# UC-04 Solicitar Customização
+| Identificação | UC-04 Solicitar Customização |
+|---------------|-------------|
+| Função | Informar as características do produto a qual quer ser produzido |
+| Atores | Cliente <p> Engenheiro/Designer |
+| Pré-condição | O cliente deve estar logado |
+| Pós-condição | O carrinho de compras é atualizado |
+| Fluxo Principal | <p> 1.	O Cliente acessa a área de Peças Customizadas <p> 2.	O Sistema apresenta todos os campos a serem completados pelo cliente (Questionário) <p> 3.	O Cliente informa todas as características do produto customizado <p> 4.	O Sistema informa o envio das especificações ao cliente e direciona as informações para o Engenheiro/Designer <p> 5.	O Engenheiro/Designer valida as informações e faz um orçamento do projeto <p> 6.	O Sistema envia o orçamento do projeto ao cliente e adiciona o orçamento dentro do carrinho da conta do cliente |
+| Fluxo Alternativo | <p> 3a1. O Cliente informa apenas algumas características do produto e tenta enviar o formulário <p> 3a1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> 3a1.2. Retorna ao passo 3 do fluxo principal |
+| Fluxo de Exceção | <p> 3e1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1. O Cliente envia o formulário incompleto <p> 3e1.1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2. O Cliente sai da página do questionário <p> 3e1.2.1. O Sistema descarta todas as informações preenchidas |
+
+# UC-07 Acompanhar Entrega
+| Identificação | UC-07 Acompanhar Entrega |
+|---------------|-------------|
+| Função | Possibilitar ao cliente de acompanhar o status do envio do produto até a entrega |
+| Atores | Cliente <p> Sistema de Entrega |
+| Pré-condição | O Cliente necessitar ter comprado um produto / Existe um pedido |
+| Pós-condição | Atualização do status de pedido do cliente |
+| Fluxo Principal | <p> 1.	O Sistema informa o envio da peça ao cliente, com os dados do envio e a previsão de entrega <p> 2.	O Cliente verifica o status do envio <p> 3.	O Sistema de entrega envia o status do envio ao Sistema <p> 4.	O Sistema apresenta ao cliente o status atual a entrega <p> 5.	O Sistema de entrega informa a entrega do produto <p> 6.	O Sistema informa ao cliente que o produto foi entregue <p> 7.	O Cliente confirma a recepção do produto |
+| Fluxo Alternativo | <p> 5a1. O Sistema de entrega informa que o cliente não estava na residência na hora da entrega <p> 5a1.1. O Sistema informa ao cliente que será realizada uma nova tentativa de entrega à residência do cliente <p> 5a1.2. Retornar ao passo 4 do Fluxo Principal |
+| Fluxo de Exceção | <p> 3e1. O Sistema de entrega informa que o endereço de entrega não existe <p> 3e1.1. O Sistema informa ao usuário para trocar o endereço de entrega, mantendo o status de envio como pendente <p> <br> <p> 5e1. O Sistema de entrega informa que o cliente não estava na residência na hora da entrega após a terceira tentativa <p> 5e1.1. O Sistema informa ao cliente que o produto ficará armazenado até que o cliente confirme que estará na residência para receber o produto |
+
+
+
 
 
 
