@@ -20,6 +20,18 @@
 | Fluxo Alternativo | <p> 3a1. O Cliente informa apenas algumas características do produto e tenta enviar o formulário <p> 3a1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> 3a1.2. Retorna ao passo 3 do fluxo principal |
 | Fluxo de Exceção | <p> 3e1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1. O Cliente envia o formulário incompleto <p> 3e1.1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2. O Cliente sai da página do questionário <p> 3e1.2.1. O Sistema descarta todas as informações preenchidas |
 
+# UC-05 Avaliar Produto
+| Identificação | UC-05 Avaliar Produto |
+|---------------|-------------|
+| Função | Avaliação do protótipo para modelagem personalizada do produto |
+| Atores | Cliente e Engenheiro/Designer |
+| Pré-condição | Pedido com status de produto recebido pelo cliente |
+| Pós-condição | Notificação ao setor de produção de Protótipo aprovado |
+| Fluxo Principal |  <p> 1.	O Sistema envia o protótipo de peças customizadas ao cliente <p> 2.	Cliente recebe design do protótipo feito pelo Engenheiro/Designer <p> 3.	Cliente avalia o protótipo <p> 4.	Cliente solicita as alterações ao Engenheiro/Designer para que o mesmo atenda suas demandas <p> 5.   O sistema envia solicitação de alterações ao Engenheiro/Designer <p> 6.  Engenheiro/Designer recebem a avaliação <p> 7. Engenheiro/Designer realizam as alterações finais da peça customizada  <p> 8. O sistema envia protótipo com alerações, ao cliente <p> 9. O cliente avalia o protótipo com as alterações <p> 10. Cliente finaliza a customização <p> 11. Vai para o UC-03 Comprar a Peça onde será realizado a compra do produto customizado  |
+| Fluxo Alternativo | <p> 6a1. O Cliente avalia o protótipo com as alterações <p> 6a1.1. O Cliente solicita novas alterações ao protótipo <p> 6a1.2. Engenheiro/Designer realizam novamente as alterações solicitadas <p> 6a1.3. O Cliente avalia novamente o protótipo. <p> 6a1.4. Cliente finaliza a customização. |
+| Fluxo de Exceção | <p> 4e1. O Cliente não preenche corretamente o formulário de alterações <p> 4e1.1. O Sistema mantem as solicitações escritas do produto como pendente na tela de avaliação
+
+
 # UC-07 Acompanhar Entrega
 | Identificação | UC-07 Acompanhar Entrega |
 |---------------|-------------|
