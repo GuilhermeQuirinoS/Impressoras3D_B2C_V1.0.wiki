@@ -20,8 +20,8 @@
 | Fluxo Alternativo | <p> 3a1. O Cliente informa apenas algumas características do produto e tenta enviar o formulário <p> 3a1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> 3a1.2. Retorna ao passo 3 do fluxo principal |
 | Fluxo de Exceção | <p> 3e1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1. O Cliente envia o formulário incompleto <p> 3e1.1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2. O Cliente sai da página do questionário <p> 3e1.2.1. O Sistema descarta todas as informações preenchidas |
 
-# UC-05 Avaliar Produto
-| Identificação | UC-05 Avaliar Produto |
+# UC-05 Avaliar Protótipo
+| Identificação | UC-05 Avaliar Protótipo |
 |---------------|-------------|
 | Função | Avaliação do protótipo para modelagem personalizada do produto |
 | Atores | Cliente e Engenheiro/Designer |
@@ -31,6 +31,16 @@
 | Fluxo Alternativo | <p> 6a1. O Cliente avalia o protótipo com as alterações <p> 6a1.1. O Cliente solicita novas alterações ao protótipo <p> 6a1.2. Engenheiro/Designer realizam novamente as alterações solicitadas <p> 6a1.3. O Cliente avalia novamente o protótipo. <p> 6a1.4. Cliente finaliza a customização. |
 | Fluxo de Exceção | <p> 4e1. O Cliente não preenche corretamente o formulário de alterações <p> 4e1.1. O Sistema mantem as solicitações escritas do produto como pendente na tela de avaliação
 
+# UC-06 Avaliar Produto
+| Identificação | UC-05 Avaliar Produto |
+|---------------|-------------|
+| Função | Avaliação do produto entregue |
+| Atores | Cliente  |
+| Pré-condição | Produto enviado ao cliente |
+| Pós-condição | Pedido com status de concluído |
+| Fluxo Principal |  <p> 1.	O Sistema notifica o cliente que o produto foi entregue no endereço de destino <p> 2.	O Cliente confirma o recebimento do produto <p> 3.	 O Sistema pede para o cliente avaliar o produto entregue <p> 4.	O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 5.   O Sistema recebe a avaliação do cliente e repassa os comentários ao Engenheiro/Designer <p> 6.  O Engenheiro/Designer recebe a avaliação para futuros aprimoramentos do produto |
+| Fluxo Alternativo | <p> 3a1. O Cliente informa que a peça está com defeito <p> 3a1.1. O Sistema repassa a informação para o Engenheiro/Designer <p> 3a1.2. O Engenheiro/Designer recebe a informação e começa a produção de um novo produto para a entrega <p> 6a1.3. Retorna ao passo 1 do fluxo principal |
+| Fluxo de Exceção | <p> 1e1. Cliente não recebe a peça final que foi enviada dentro do prazo de entrega. <p> 1e1.1. O Cliente faz a avaliação do não recebimento da peça final para o Engenheiro/Designer <p> 1e1.2. Engenheiro/Designer recebem a avaliação. <p> 1e1.3. Auto Fusion 3D entra e contato com Sistema de Entrega <p> 1e1.4 Sistema de Entrega paga multa de atraso.
 
 # UC-07 Acompanhar Entrega
 | Identificação | UC-07 Acompanhar Entrega |
