@@ -32,7 +32,7 @@
 | Fluxo de Exceção | <p> 4e1. O Cliente não preenche corretamente o formulário de alterações <p> 4e1.1. O Sistema mantem as solicitações escritas do produto como pendente na tela de avaliação
 
 # UC-06 Avaliar Produto
-| Identificação | UC-05 Avaliar Produto |
+| Identificação | UC-06 Avaliar Produto |
 |---------------|-------------|
 | Função | Avaliação do produto entregue |
 | Atores | Cliente  |
