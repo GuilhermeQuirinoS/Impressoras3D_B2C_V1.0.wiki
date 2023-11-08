@@ -1,3 +1,14 @@
+# UC-01 Realizar Cadastro
+| Identificação | UC-01 Realizar Cadastro |
+|---------------|-------------|
+| Função | Realizar o cadastro no Sistema |
+| Atores | Cliente |
+| Pré-condição | Não há |
+| Pós-condição | Armazenar os dados pessoais e autenticar o usuário, concedendo acesso ao aplicativo |
+| Fluxo Principal |  <p> 1.	O Cliente solicita o cadastro no aplicativo <p> 2.	O Sistema requisita os dados do cliente (Nome, e-mail, senha)  <p> 3.	O Cliente insere as informações requisitadas <p> 4.	O Sistema valida e armazena os dados do cliente <p> 5. O Sistema envia a confirmação do cadastro no aplicativo ao cliente |
+| Fluxo Alternativo | <p> 3a1. O Cliente informa os dados a partir da conta Google  <p> 3a1.1 Retorna ao passo 4 do Fluxo Principal|
+| Fluxo de Exceção | <p> 3e1. O Cliente não finaliza o preenchimento das caixas de texto de acordo com o requisitado <p> 3e1.1 O Sistema informa que os dados não foram completamente preenchidos <p> 3.1.2 Retorna ao passo 2 do Fluxo Principal <p> <br> 4e1. O Cliente preenche dados incorretos (e-mail inexistente e/ou senha muito fraca) 4e1.1 O Sistema informa que os dados do cliente não condizem com o requerido <p> 4e1.2 O Cliente corrige os dados <p> 4e1.3 Retorna ao passo 4 do Fluxo Principal|
+
 # UC-02 Logar
 | Identificação | UC-02 Logar |
 |---------------|-------------|
@@ -8,6 +19,17 @@
 | Fluxo Principal |  <p> 1.	O Cliente acessa a página de login do aplicativo <p> 2.	O Sistema informa as opções de acesso <p> 3.	O Cliente informa o nome do usuário e a senha <p> 4.	O Sistema verifica as credenciais apresentadas e concede o acesso ao cliente |
 | Fluxo Alternativo | <p> 3a1. O Cliente acessa a área de cadastro <p> 3a1.1. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.2. Retornar ao passo 3 do fluxo principal <p> <br> <p> 3a2. O Cliente acessa a conta com a própria conta Google <p> 3a2.1. Retornar ao passo 4 do fluxo principal |
 | Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.1 Retornar ao passo 4 do fluxo principal <p> <br> <p> 4e1.2. O Cliente continua informando as credenciais erradas <p> 4e1.2.1. O Sistema apresenta uma etapa de verificação humana ao cliente |
+
+# UC-03 Comprar Peça
+| Identificação | UC-03 Comprar Peça |
+|---------------|-------------|
+| Função | Comprar uma peça de carro impressa em 3D |
+| Atores | Cliente |
+| Pré-condição | Não há |
+| Pós-condição | A peça começa a ser desenvolvida/produzida pela AutoFusion 3D |
+| Fluxo Principal |  <p> 1.	O Cliente solicita o catálogo de peças produzidas <p> 2.	O Sistema apresenta o catálogo com as peças oferecidas pela AutoFusion 3D <p> 3.	O Cliente seleciona um produto <p> 4.	O Sistema apresenta as características do produto: Dimensões, fotos, material e preço <p> 5. O Cliente adiciona um produto ao carrinho, informando a quantidade de peças desejadas <p> 6. O Sistema junta todos os produtos adicionados pelo cliente dentro do carrinho, calculando o preço total junto com o frete <p> 7. O Cliente seleciona os produtos que quer comprar no momento, seleciona o cartão e realiza a compra <p> 8. O Sistema envia o pedido para a produção |
+| Fluxo Alternativo | <p> 1a1. O Cliente solicita uma peça customizada <p> 1a1.1. Extensão para o caso de uso UC-04 Solicitar Customização <p> 1a1.2. Retorna ao o passo 6 do Fluxo Principal |
+| Fluxo de Exceção | <p> 7e1. O cartão do cliente falha na compra <p> 7e1.1. O Sistema informa ao cliente para revisar os dados do cartão <p> 7e1.2. O Cliente realiza as mudanças necessárias no cartão <p> 7e1.3. Retorna ao passo 7 do Fluxo Principal |
 
 # UC-04 Solicitar Customização
 | Identificação | UC-04 Solicitar Customização |
@@ -35,7 +57,7 @@
 | Identificação | UC-06 Avaliar Produto |
 |---------------|-------------|
 | Função | Avaliação do produto entregue |
-| Atores | Cliente  |
+| Atores | Cliente <p> Engenheiro/Designer  |
 | Pré-condição | Produto enviado ao cliente |
 | Pós-condição | Pedido com status de concluído |
 | Fluxo Principal |  <p> 1.	O Sistema notifica o cliente que o produto foi entregue no endereço de destino <p> 2.	O Cliente confirma o recebimento do produto <p> 3.	 O Sistema pede para o cliente avaliar o produto entregue <p> 4.	O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 5.   O Sistema recebe a avaliação do cliente e repassa os comentários ao Engenheiro/Designer <p> 6.  O Engenheiro/Designer recebe a avaliação para futuros aprimoramentos do produto |
