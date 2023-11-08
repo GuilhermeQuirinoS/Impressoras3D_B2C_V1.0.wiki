@@ -1,3 +1,5 @@
+![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Modelo_Dominio.jpg)
+
 | Classe            | Descrição                                                 |
 |-------------------|-----------------------------------------------------------|
 | Cliente            | A classe Cliente é responsável por armazenar o nome, CPF e email de cada usuário. O Cliente avalia o(s) Protótipo(s); O Cliente realiza Pedido(s); O Cliente tem Residência(s); O Cliente possui Conta. |
