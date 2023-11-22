@@ -1,3 +1,6 @@
+<img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Prototipo_Telas_Inicio.png" width=50% height=50%>
+<img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Prototipo_Telas_Menus.png" width=50% height=50%>
+
 ## Cadastro e Login
 <img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Auto%20Fusion%203D-01.png" width=20% height=20%>
 <img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Auto%20Fusion%203D-02.png" width=20% height=20%>
