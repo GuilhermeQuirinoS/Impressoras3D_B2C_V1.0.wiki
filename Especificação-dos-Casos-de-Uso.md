@@ -35,7 +35,7 @@
 | Identificação | UC-04 Solicitar Customização |
 |---------------|-------------|
 | Função | Informar as características do produto a qual quer ser produzido |
-| Atores | Cliente <p> Engenheiro/Designer |
+| Atores | Cliente |
 | Pré-condição | O Cliente deve estar logado |
 | Pós-condição | Não há |
 | Fluxo Principal | <p> 1.	O Cliente acessa a área de Peças Customizadas <p> 2.	O Sistema apresenta todos os campos a serem completados pelo cliente (Questionário) <p> 3.	O Cliente informa todas as características do produto customizado <p> 4.	O Sistema informa o envio das especificações ao cliente e direciona as informações para o Engenheiro/Designer <p> 5. Extensão para o caso de uso UC-05 Avaliar Questionário|
@@ -46,7 +46,7 @@
 | Identificação | UC-05 Avaliar Questionário |
 |---------------|-------------|
 | Função | Avaliação das respostas do questionário da solicitação de uma peça customizada |
-| Atores | Cliente <p> Engenheiro/Designer |
+| Atores | Engenheiro/Designer |
 | Pré-condição | O Cliente deve ter enviado um questionário |
 | Pós-condição | Não há |
 | Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe as respostas do questionário do Cliente <p> 2.	O Engenheiro/Designer avalia as respostas e faz um orçamento do projeto <p> 3.	O Engenheiro/Designer coloca o orçamento no Sistema <p> 4.	O Sistema envia o orçamento do pedido para o Cliente|
@@ -57,7 +57,7 @@
 | Identificação | UC-06 Avaliar Protótipo |
 |---------------|-------------|
 | Função | Avaliação do protótipo para modelagem personalizada do produto |
-| Atores | Cliente <p> Engenheiro/Designer |
+| Atores | Cliente |
 | Pré-condição | O Cliente deve ter recebido um protótipo |
 | Pós-condição | Notificação para o Engenheiro/Designer iniciar o processo de produção do pedido personalizado |
 | Fluxo Principal |  <p> 1.	O Cliente recebe design do protótipo feito pelo Engenheiro/Designer pelo Sistema <p> 2.	O Sistema mostra as fotos e especificações do protótipo <p> 3. O Cliente avalia o protótipo e aprova o protótipo <p> 4.   O Sistema envia a confirmação da produção para o Engenheiro/Designer e notifica o Cliente sobre a produção do protótipo  |
@@ -68,7 +68,7 @@
 | Identificação | UC-07 Modificações no Protótipo |
 |---------------|-------------|
 | Função | Realização de modificações no protótipo a pedido do Cliente |
-| Atores | Cliente <p> Engenheiro/Designer |
+| Atores | Engenheiro/Designer |
 | Pré-condição | O Cliente deve ter solicitado modificações no protótipo |
 | Pós-condição | Não há |
 | Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe o pedido de alterações do Cliente pelo Sistema <p> 2. O Engenheiro/Designer realiza as alterações finais da peça customizada e faz upload no Sistema  <p> 3. O Sistema envia protótipo com as alterações para o Cliente <p> 4. O Sistema atualiza a página do histórico de modificações  |
@@ -90,7 +90,7 @@
 | Identificação | UC-09 Avaliar Produto |
 |---------------|-------------|
 | Função | Avaliação do produto entregue |
-| Atores | Cliente <p> Engenheiro/Designer  |
+| Atores | Cliente |
 | Pré-condição | O Produto deve ter sido entregue ao cliente |
 | Pós-condição | A avaliação é postada nas avaliações dos produtos |
 | Fluxo Principal |  <p> 1. O Cliente confirma o recebimento do produto <p> 2. O Sistema pede para o Cliente avaliar o produto entregue <p> 3. O Cliente aceita em avaliar o produto <p> 4. O Sistema pede a avaliação e comentários do produto para o Cliente <p> 5. O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 6. O Sistema recebe a avaliação do Cliente e repassa os comentários ao Engenheiro/Designer |
