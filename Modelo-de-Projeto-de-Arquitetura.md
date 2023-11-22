@@ -9,6 +9,7 @@
 <img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/UC-04%20Solicitar%20Customiza%C3%A7%C3%A3o.drawio.png" width=75% height=75%>
 
 ## UC-05 Avaliar Questionário
+<img src="https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/UC-05%20Avaliar%20Question%C3%A1rio.drawio.png" width=75% height=75%>
 
 ## UC-06 Avaliar Protótipo
 
