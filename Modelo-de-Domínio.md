@@ -1,4 +1,3 @@
-## Modelo de Domínio
 ![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Modelo%20de%20Dominio.drawio.png)
 
 | Classe            | Descrição                                                 |
