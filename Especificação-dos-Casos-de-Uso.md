@@ -82,9 +82,9 @@
 | Atores | Cliente |
 | Pré-condição | O Cliente necessitar ter comprado um produto / Existe um pedido |
 | Pós-condição | Atualização do status de entrega do pedido do cliente |
-| Fluxo Principal | <p> 1. O Sistema informa o envio da peça ao Cliente, com os dados do envio e a previsão de entrega <p> 2. O Cliente verifica o status do envio <p> 3. O Sistema apresenta ao Cliente o status atual a entrega <p> 4. O Sistema informa a entrega do produto <p> 5. O Cliente confirma a recepção do produto |
-| Fluxo Alternativo | <p> 4a1.1. O Sistema informa que o Cliente não estava na residência na hora da entrega <p> 4a1.2. O Sistema informa ao Cliente que será realizada uma nova tentativa de entrega no endereço de entrega <p> 4a1.3. Retornar ao passo 2 do Fluxo Principal |
-| Fluxo de Exceção | <p> 1e1.1. O Sistema informa ao Cliente que o endereço de entrega não existe <p> 1e1.2. O Sistema informa ao Cliente para trocar o endereço de entrega, mantendo o status de envio como pendente <p> <br> 4e1.1. O Sistema informa ao Cliente que o mesmo não estava na residência na hora da entrega após a terceira tentativa <p> 4e1.2. O Sistema informa ao cliente que o produto ficará armazenado até que o cliente confirme que estará na residência para receber o produto |
+| Fluxo Principal | <p> 1.  O Cliente verifica o status do envio <p> 2. O Sistema apresenta ao Cliente o status atual a entrega <p> 3. O Sistema informa a entrega do produto <p> 4. O Cliente confirma a recepção do produto |
+| Fluxo Alternativo | <p> 3a1.1. O Sistema informa que o Cliente não estava na residência na hora da entrega <p> 3a1.2. O Sistema informa ao Cliente que será realizada uma nova tentativa de entrega no endereço de entrega <p> 3a1.3. Retornar ao passo 2 do Fluxo Principal |
+| Fluxo de Exceção | <p> 2e1.1. O Sistema informa ao Cliente que o endereço de entrega não existe <p> 2e1.2. O Sistema informa ao Cliente para trocar o endereço de entrega, mantendo o status de envio como pendente <p> <br> 3e1.1. O Sistema informa ao Cliente que o mesmo não estava na residência na hora da entrega após a terceira tentativa <p> 3e1.2. O Sistema informa ao cliente que o produto ficará armazenado até que o cliente confirme que estará na residência para receber o produto |
 
 # UC-09 Avaliar Produto
 | Identificação | UC-09 Avaliar Produto |
