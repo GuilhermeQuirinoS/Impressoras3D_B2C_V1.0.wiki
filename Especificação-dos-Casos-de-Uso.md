@@ -71,7 +71,7 @@
 | Atores | Cliente <p> Engenheiro/Designer |
 | Pré-condição | O Cliente deve ter solicitado modificações no protótipo |
 | Pós-condição | Não há |
-| Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe o pedido de alterações do Cliente pelo Sistema <p> 2. O Engenheiro/Designer realiza as alterações finais da peça customizada e faz upload no Sistema  <p> 3. O Sistema envia protótipo com as alterações para o Cliente  |
+| Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe o pedido de alterações do Cliente pelo Sistema <p> 2. O Engenheiro/Designer realiza as alterações finais da peça customizada e faz upload no Sistema  <p> 3. O Sistema envia protótipo com as alterações para o Cliente <p> 4. O Sistema atualiza a página do histórico de modificações  |
 | Fluxo Alternativo | Não há |
 | Fluxo de Exceção | <p> 2e1.1.  O Engenheiro/Designer verifica que as alterações não são possíveis, rejeitando as alterações <p> 2e1.2. O Sistema envia uma notificação para o Cliente informando que as modificações não são possíveis |
 
