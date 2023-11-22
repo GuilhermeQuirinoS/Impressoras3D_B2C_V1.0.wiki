@@ -1,1 +1,1 @@
-![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Casos_de_Uso.png)
+![](https://github.com/GuilhermeQuirinoS/Impressoras3D_B2C_V1.0/blob/main/Caso%20de%20Uso.drawio.png)
