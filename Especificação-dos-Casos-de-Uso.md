@@ -25,7 +25,7 @@
 |---------------|-------------|
 | Função | Comprar uma peça de carro impressa em 3D |
 | Atores | Cliente |
-| Pré-condição | Não há |
+| Pré-condição | O Cliente deve estar logado |
 | Pós-condição | A peça começa a ser desenvolvida/produzida pela AutoFusion 3D |
 | Fluxo Principal |  <p> 1.	O Cliente solicita o catálogo de peças produzidas <p> 2.	O Sistema apresenta o catálogo com as peças oferecidas pela AutoFusion 3D <p> 3.	O Cliente seleciona um produto <p> 4.	O Sistema apresenta as características do produto: Dimensões, fotos, material e preço <p> 5. O Cliente adiciona um produto ao carrinho, informando a quantidade de peças desejadas <p> 6. O Sistema junta todos os produtos adicionados pelo cliente dentro do carrinho, calculando o preço total junto com o frete <p> 7. O Cliente seleciona os produtos que quer comprar no momento e seleciona a forma de pagamento <p> 8. O Cliente realiza a compra do(s) produto(s) <p> 9. O Sistema notifica a compra para o cliente <p> 10. O Sistema envia o pedido para a produção <p> 11. O Sistema atualiza a página de pedidos do cliente|
 | Fluxo Alternativo | <p> 1a1.1. O Cliente solicita uma peça customizada <p> 1a1.2. Extensão para o caso de uso UC-04 Solicitar Customização <p> 1a1.3. Retorna ao o passo 6 do Fluxo Principal |
