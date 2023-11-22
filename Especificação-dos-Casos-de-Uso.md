@@ -93,8 +93,8 @@
 | Atores | Cliente <p> Engenheiro/Designer  |
 | Pré-condição | O Produto deve ter sido entregue ao cliente |
 | Pós-condição | A avaliação é postada nas avaliações dos produtos |
-| Fluxo Principal |  <p> 1. O Cliente confirma o recebimento do produto <p> 2. O Sistema pede para o Cliente avaliar o produto entregue <p> 3. O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 4. O Sistema recebe a avaliação do Cliente e repassa os comentários ao Engenheiro/Designer |
-| Fluxo Alternativo | <p> 3a1.1. O Cliente informa que a peça está com defeito <p> 3a1.2. O Sistema repassa a informação para o Engenheiro/Designer para realizar a nova produção do produto <p> 3a1.3. Extensão para o caso de uso UC-08 Acompanhar Entrega |
+| Fluxo Principal |  <p> 1. O Cliente confirma o recebimento do produto <p> 2. O Sistema pede para o Cliente avaliar o produto entregue <p> 3. O Cliente aceita em avaliar o produto <p> 4. O Sistema pede a avaliação e comentários do produto para o Cliente <p> 5. O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 6. O Sistema recebe a avaliação do Cliente e repassa os comentários ao Engenheiro/Designer |
+| Fluxo Alternativo | <p> 5a1.1. O Cliente informa que a peça está com defeito <p> 5a1.2. O Sistema repassa a informação para o Engenheiro/Designer para realizar a nova produção do produto <p> 5a1.3. Extensão para o caso de uso UC-08 Acompanhar Entrega |
 | Fluxo de Exceção | <p> 1e1.1. O Cliente não recebe a peça final que foi enviada dentro do prazo de entrega. <p> 1e1.2. O Cliente faz a avaliação do não recebimento da peça final <p> 1e1.3. O Sistema envia a avaliação para o Engenheiro/Designer para realizar uma nova produção e entrega do produto <p> <br> 3e1.1. O Cliente não faz a avaliação do produto <p> 3e1.2. O Sistema finaliza o pedido sem avaliação|
 
 
