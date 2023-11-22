@@ -60,7 +60,7 @@
 | Atores | Cliente <p> Engenheiro/Designer |
 | Pré-condição | O Cliente deve ter recebido um protótipo |
 | Pós-condição | Notificação para o Engenheiro/Designer iniciar o processo de produção do pedido personalizado |
-| Fluxo Principal |  <p> 1.	O Cliente recebe design do protótipo feito pelo Engenheiro/Designer pelo Sistema <p> 2.	O Cliente avalia o protótipo e aprova o protótipo <p> 3.   O Sistema envia a confirmação da produção para o Engenheiro/Designer  |
+| Fluxo Principal |  <p> 1.	O Cliente recebe design do protótipo feito pelo Engenheiro/Designer pelo Sistema <p> 2.	O Sistema mostra as fotos e especificações do protótipo <p> 3. O Cliente avalia o protótipo e aprova o protótipo <p> 4.   O Sistema envia a confirmação da produção para o Engenheiro/Designer e notifica o Cliente sobre a produção do protótipo  |
 | Fluxo Alternativo | <p> 2a1.1. O Cliente solicita alterações ao protótipo <p> 2a1.2. Extensão para o caso de uso UC-07 Modificações no Protótipo <p> 3a1.3. Retorna ao passo 1 do Fluxo Principal |
 | Fluxo de Exceção | <p> 2e1.1. O Cliente não aprova e nem solicita modificações no protótipo <p> 2e1.2. O Sistema armazena o protótipo e mantem o status do pedido como pendente |
 
