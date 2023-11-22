@@ -4,10 +4,10 @@
 | Função | Realizar o cadastro no Sistema |
 | Atores | Cliente |
 | Pré-condição | Não há |
-| Pós-condição | Armazenar os dados pessoais e autenticar o usuário, concedendo acesso ao aplicativo |
-| Fluxo Principal |  <p> 1.	O Cliente solicita o cadastro no aplicativo <p> 2.	O Sistema requisita os dados do cliente (Nome, e-mail, senha)  <p> 3.	O Cliente insere as informações requisitadas <p> 4.	O Sistema valida e armazena os dados do cliente <p> 5. O Sistema envia a confirmação do cadastro no aplicativo ao cliente |
-| Fluxo Alternativo | <p> 3a1. O Cliente informa os dados a partir da conta Google  <p> 3a1.1 Retorna ao passo 4 do Fluxo Principal|
-| Fluxo de Exceção | <p> 3e1. O Cliente não finaliza o preenchimento das caixas de texto de acordo com o requisitado <p> 3e1.1 O Sistema informa que os dados não foram completamente preenchidos <p> 3.1.2 Retorna ao passo 2 do Fluxo Principal <p> <br> 4e1. O Cliente preenche dados incorretos (e-mail inexistente e/ou senha muito fraca) 4e1.1 O Sistema informa que os dados do cliente não condizem com o requerido <p> 4e1.2 O Cliente corrige os dados <p> 4e1.3 Retorna ao passo 4 do Fluxo Principal|
+| Pós-condição | Armazenar os dados pessoais do usuário, concedendo a conta criada o acesso ao aplicativo |
+| Fluxo Principal |  <p> 1.	O Cliente solicita o cadastro no aplicativo <p> 2.	O Sistema requisita os dados do cliente (Nome, e-mail, CPF e senha)  <p> 3.	O Cliente insere as informações requisitadas <p> 4.	O Sistema valida e armazena os dados do cliente <p> 5. O Sistema envia uma solicitação de verificação no e-mail do cliente <p> 6. O Cliente verifica a solicitação no e-mail <p> 7. O Sistema recebe a resposta da verificação e autoriza o uso da conta |
+| Fluxo Alternativo | <p> 3a1.1. O Cliente informa os dados a partir da conta Google  <p> 3a1.2. Retorna ao passo 4 do Fluxo Principal|
+| Fluxo de Exceção | <p> 3e1.1. O Cliente não finaliza o preenchimento das caixas de texto de acordo com o requisitado <p> 3e1.2. O Sistema informa que os dados não foram completamente preenchidos <p> 3.1.3. Retorna ao passo 2 do Fluxo Principal <p> <br> 4e1.1. O Cliente preenche dados incorretos (e-mail inexistente e/ou senha muito fraca) <p> 4e1.2. O Sistema informa que os dados do cliente não condizem com o requerido <p> 4e1.3. O Cliente corrige os dados <p> 4e1.4. Retorna ao passo 4 do Fluxo Principal|
 
 # UC-02 Logar
 | Identificação | UC-02 Logar |
@@ -16,9 +16,9 @@
 | Atores | Cliente |
 | Pré-condição | Não há |
 | Pós-condição | O Cliente tem acesso aos dados pessoais |
-| Fluxo Principal |  <p> 1.	O Cliente acessa a página de login do aplicativo <p> 2.	O Sistema informa as opções de acesso <p> 3.	O Cliente informa o nome do usuário e a senha <p> 4.	O Sistema verifica as credenciais apresentadas e concede o acesso ao cliente |
-| Fluxo Alternativo | <p> 3a1. O Cliente acessa a área de cadastro <p> 3a1.1. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.2. Retornar ao passo 3 do fluxo principal <p> <br> <p> 3a2. O Cliente acessa a conta com a própria conta Google <p> 3a2.1. Retornar ao passo 4 do fluxo principal |
-| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.1 Retornar ao passo 4 do fluxo principal <p> <br> <p> 4e1.2. O Cliente continua informando as credenciais erradas <p> 4e1.2.1. O Sistema apresenta uma etapa de verificação humana ao cliente |
+| Fluxo Principal |  <p> 1.	O Cliente acessa a página de login do aplicativo <p> 2.	O Sistema informa as opções de acesso <p> 3.	O Cliente informa o nome do usuário (e-mail) e a senha <p> 4.	O Sistema verifica as credenciais apresentadas e concede o acesso ao cliente |
+| Fluxo Alternativo | <p> 3a1.1. O Cliente acessa a área de cadastro <p> 3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.3. Retornar ao passo 3 do Fluxo Principal <p> <br> <p> 3a2.1. O Cliente acessa a conta com a própria conta Google <p> 3a2.2. Retornar ao passo 4 do Fluxo Principal |
+| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.2. Retornar ao passo 4 do Fluxo Principal <p> <br> <p> 4e1.2.1. O Cliente continua informando as credenciais erradas <p> 4e1.2.2. O Sistema apresenta uma etapa de verificação humana ao cliente |
 
 # UC-03 Comprar Peça
 | Identificação | UC-03 Comprar Peça |
@@ -27,9 +27,9 @@
 | Atores | Cliente |
 | Pré-condição | Não há |
 | Pós-condição | A peça começa a ser desenvolvida/produzida pela AutoFusion 3D |
-| Fluxo Principal |  <p> 1.	O Cliente solicita o catálogo de peças produzidas <p> 2.	O Sistema apresenta o catálogo com as peças oferecidas pela AutoFusion 3D <p> 3.	O Cliente seleciona um produto <p> 4.	O Sistema apresenta as características do produto: Dimensões, fotos, material e preço <p> 5. O Cliente adiciona um produto ao carrinho, informando a quantidade de peças desejadas <p> 6. O Sistema junta todos os produtos adicionados pelo cliente dentro do carrinho, calculando o preço total junto com o frete <p> 7. O Cliente seleciona os produtos que quer comprar no momento, seleciona o cartão e realiza a compra <p> 8. O Sistema envia o pedido para a produção |
-| Fluxo Alternativo | <p> 1a1. O Cliente solicita uma peça customizada <p> 1a1.1. Extensão para o caso de uso UC-04 Solicitar Customização <p> 1a1.2. Retorna ao o passo 6 do Fluxo Principal |
-| Fluxo de Exceção | <p> 7e1. O cartão do cliente falha na compra <p> 7e1.1. O Sistema informa ao cliente para revisar os dados do cartão <p> 7e1.2. O Cliente realiza as mudanças necessárias no cartão <p> 7e1.3. Retorna ao passo 7 do Fluxo Principal |
+| Fluxo Principal |  <p> 1.	O Cliente solicita o catálogo de peças produzidas <p> 2.	O Sistema apresenta o catálogo com as peças oferecidas pela AutoFusion 3D <p> 3.	O Cliente seleciona um produto <p> 4.	O Sistema apresenta as características do produto: Dimensões, fotos, material e preço <p> 5. O Cliente adiciona um produto ao carrinho, informando a quantidade de peças desejadas <p> 6. O Sistema junta todos os produtos adicionados pelo cliente dentro do carrinho, calculando o preço total junto com o frete <p> 7. O Cliente seleciona os produtos que quer comprar no momento e seleciona a forma de pagamento <p> 8. O Cliente realiza a compra do(s) produto(s) <p> 9. O Sistema notifica a compra para o cliente <p> 10. O Sistema envia o pedido para a produção <p> 11. O Sistema atualiza a página de pedidos do cliente|
+| Fluxo Alternativo | <p> 1a1.1. O Cliente solicita uma peça customizada <p> 1a1.2. Extensão para o caso de uso UC-04 Solicitar Customização <p> 1a1.3. Retorna ao o passo 6 do Fluxo Principal |
+| Fluxo de Exceção | <p> 7e1.1. O cartão do cliente falha na compra <p> 7e1.2. O Sistema informa ao cliente para revisar os dados do cartão <p> 7e1.3. O Cliente edita as informações do cartão <p> 7e1.4. Retorna ao passo 7 do Fluxo Principal |
 
 # UC-04 Solicitar Customização
 | Identificação | UC-04 Solicitar Customização |
@@ -37,10 +37,21 @@
 | Função | Informar as características do produto a qual quer ser produzido |
 | Atores | Cliente <p> Engenheiro/Designer |
 | Pré-condição | O cliente deve estar logado |
-| Pós-condição | O carrinho de compras é atualizado |
-| Fluxo Principal | <p> 1.	O Cliente acessa a área de Peças Customizadas <p> 2.	O Sistema apresenta todos os campos a serem completados pelo cliente (Questionário) <p> 3.	O Cliente informa todas as características do produto customizado <p> 4.	O Sistema informa o envio das especificações ao cliente e direciona as informações para o Engenheiro/Designer <p> 5.	O Engenheiro/Designer valida as informações e faz um orçamento do projeto <p> 6.	O Sistema envia o orçamento do projeto ao cliente e adiciona o orçamento dentro do carrinho da conta do cliente |
-| Fluxo Alternativo | <p> 3a1. O Cliente informa apenas algumas características do produto e tenta enviar o formulário <p> 3a1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> 3a1.2. Retorna ao passo 3 do fluxo principal |
-| Fluxo de Exceção | <p> 3e1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1. O Cliente envia o formulário incompleto <p> 3e1.1.1. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2. O Cliente sai da página do questionário <p> 3e1.2.1. O Sistema descarta todas as informações preenchidas |
+| Pós-condição | Não há |
+| Fluxo Principal | <p> 1.	O Cliente acessa a área de Peças Customizadas <p> 2.	O Sistema apresenta todos os campos a serem completados pelo cliente (Questionário) <p> 3.	O Cliente informa todas as características do produto customizado <p> 4.	O Sistema informa o envio das especificações ao cliente e direciona as informações para o Engenheiro/Designer <p> 5. Extensão para o caso de uso UC-05 Avaliar Questionário|
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | <p> 3e1.1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1.1. O Cliente envia o formulário incompleto <p> 3e1.1.2. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2.1. O Cliente sai da página do questionário <p> 3e1.2.2. O Sistema descarta todas as informações preenchidas |
+
+# UC-05 Avaliar Questionário
+| Identificação | UC-05 Avaliar Questionário |
+|---------------|-------------|
+| Função | Avaliação das respostas do questionário da solicitação de uma peça customizada |
+| Atores | Cliente e Engenheiro/Designer |
+| Pré-condição | O Cliente deve ter enviado um questionário |
+| Pós-condição | Não há |
+| Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe as respostas do questionário do Cliente <p> 2.	O Engenheiro/Designer avalia as respostas e faz um orçamento do projeto <p> 3.	O Engenheiro/Designer coloca o orçamento no Sistema <p> 4.	O Sistema envia o orçamento do pedido para o Cliente|
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | <p> 3e1.1.  O Engenheiro/Designer informa no Sistema que o produto desejado não pode ser produzido  <p> 3e1.2. O Sistema informa ao Cliente que o produto não pode ser produzido, cancelando o pedido |
 
 # UC-05 Avaliar Protótipo
 | Identificação | UC-05 Avaliar Protótipo |
@@ -60,7 +71,7 @@
 | Atores | Cliente <p> Engenheiro/Designer  |
 | Pré-condição | Produto enviado ao cliente |
 | Pós-condição | Pedido com status de concluído |
-| Fluxo Principal |  <p> 1.	O Sistema notifica o cliente que o produto foi entregue no endereço de destino <p> 2.	O Cliente confirma o recebimento do produto <p> 3.	 O Sistema pede para o cliente avaliar o produto entregue <p> 4.	O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 5.   O Sistema recebe a avaliação do cliente e repassa os comentários ao Engenheiro/Designer <p> 6.  O Engenheiro/Designer recebe a avaliação para futuros aprimoramentos do produto |
+| Fluxo Principal |  <p> 1.	O Sistema notifica o cliente que o produto foi entregue no endereço de destino <p> 2.	O Cliente confirma o recebimento do produto <p> 3.	 O Sistema pede para o cliente avaliar o produto entregue <p> 4.	O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 5.   O Sistema recebe a avaliação do cliente e repassa os comentários ao Engenheiro/Designer |
 | Fluxo Alternativo | <p> 3a1. O Cliente informa que a peça está com defeito <p> 3a1.1. O Sistema repassa a informação para o Engenheiro/Designer <p> 3a1.2. O Engenheiro/Designer recebe a informação e começa a produção de um novo produto para a entrega <p> 3a1.3. Retorna ao passo 1 do Fluxo Principal |
 | Fluxo de Exceção | <p> 1e1. Cliente não recebe a peça final que foi enviada dentro do prazo de entrega. <p> 1e1.1. O Cliente faz a avaliação do não recebimento da peça final <p> 1e1.2. O Sistema envia a avaliação para o Engenheiro/Designer <p> 1e1.3. O Engenheiro/Designer recebem a avaliação e entram em contato com o Sistema de Entrega <p> 1e1.4 O Sistema de Entrega recebe e paga multa de atraso |
 
