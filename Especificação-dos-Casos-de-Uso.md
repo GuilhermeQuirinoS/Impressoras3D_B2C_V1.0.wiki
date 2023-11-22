@@ -17,8 +17,8 @@
 | Pré-condição | Não há |
 | Pós-condição | O Cliente tem acesso aos dados pessoais |
 | Fluxo Principal |  <p> 1.	O Cliente acessa a página de login do aplicativo <p> 2.	O Sistema informa as opções de acesso <p> 3.	O Cliente informa o nome do usuário (e-mail) e a senha <p> 4.	O Sistema verifica as credenciais apresentadas e concede o acesso ao cliente |
-| Fluxo Alternativo | <p> 3a1.1. O Cliente acessa a área de cadastro <p> 3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.3. Retornar ao passo 3 do Fluxo Principal <p> <br> <p> 3a2.1. O Cliente acessa a conta com a própria conta Google <p> 3a2.2. Retornar ao passo 4 do Fluxo Principal |
-| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> <p> 4e1.1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.2. Retornar ao passo 4 do Fluxo Principal <p> <br> <p> 4e1.2.1. O Cliente continua informando as credenciais erradas <p> 4e1.2.2. O Sistema apresenta uma etapa de verificação humana ao cliente |
+| Fluxo Alternativo | <p> 3a1.1. O Cliente acessa a área de cadastro <p> 3a1.2. Extensão para o caso de uso UC-01 Realizar Cadastro <p> 3a1.3. Retornar ao passo 3 do Fluxo Principal <p> <br> 3a2.1. O Cliente acessa a conta com a própria conta Google <p> 3a2.2. Retornar ao passo 4 do Fluxo Principal |
+| Fluxo de Exceção | <p> 4e1. O Sistema informa que as credenciais estão erradas <p> <br> 4e1.1.1. O Cliente corrige os dados das credenciais <p> 4e1.1.2. Retornar ao passo 4 do Fluxo Principal <p> <br> 4e1.2.1. O Cliente continua informando as credenciais erradas <p> 4e1.2.2. O Sistema apresenta uma etapa de verificação humana ao cliente |
 
 # UC-03 Comprar Peça
 | Identificação | UC-03 Comprar Peça |
@@ -36,55 +36,67 @@
 |---------------|-------------|
 | Função | Informar as características do produto a qual quer ser produzido |
 | Atores | Cliente <p> Engenheiro/Designer |
-| Pré-condição | O cliente deve estar logado |
+| Pré-condição | O Cliente deve estar logado |
 | Pós-condição | Não há |
 | Fluxo Principal | <p> 1.	O Cliente acessa a área de Peças Customizadas <p> 2.	O Sistema apresenta todos os campos a serem completados pelo cliente (Questionário) <p> 3.	O Cliente informa todas as características do produto customizado <p> 4.	O Sistema informa o envio das especificações ao cliente e direciona as informações para o Engenheiro/Designer <p> 5. Extensão para o caso de uso UC-05 Avaliar Questionário|
 | Fluxo Alternativo | Não há |
-| Fluxo de Exceção | <p> 3e1.1. O Cliente informa apenas algumas características do produto <p> <br> <p> 3e1.1.1. O Cliente envia o formulário incompleto <p> 3e1.1.2. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> <p> 3e1.2.1. O Cliente sai da página do questionário <p> 3e1.2.2. O Sistema descarta todas as informações preenchidas |
+| Fluxo de Exceção | <p> 3e1.1. O Cliente informa apenas algumas características do produto <p> <br> 3e1.1.1. O Cliente envia o formulário incompleto <p> 3e1.1.2. O Sistema impede o envio das especificações, informando ao cliente que faltam campos a serem completados <p> <br> 3e1.2.1. O Cliente sai da página do questionário <p> 3e1.2.2. O Sistema descarta todas as informações preenchidas |
 
 # UC-05 Avaliar Questionário
 | Identificação | UC-05 Avaliar Questionário |
 |---------------|-------------|
 | Função | Avaliação das respostas do questionário da solicitação de uma peça customizada |
-| Atores | Cliente e Engenheiro/Designer |
+| Atores | Cliente <p> Engenheiro/Designer |
 | Pré-condição | O Cliente deve ter enviado um questionário |
 | Pós-condição | Não há |
 | Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe as respostas do questionário do Cliente <p> 2.	O Engenheiro/Designer avalia as respostas e faz um orçamento do projeto <p> 3.	O Engenheiro/Designer coloca o orçamento no Sistema <p> 4.	O Sistema envia o orçamento do pedido para o Cliente|
 | Fluxo Alternativo | Não há |
 | Fluxo de Exceção | <p> 3e1.1.  O Engenheiro/Designer informa no Sistema que o produto desejado não pode ser produzido  <p> 3e1.2. O Sistema informa ao Cliente que o produto não pode ser produzido, cancelando o pedido |
 
-# UC-05 Avaliar Protótipo
-| Identificação | UC-05 Avaliar Protótipo |
+# UC-06 Avaliar Protótipo
+| Identificação | UC-06 Avaliar Protótipo |
 |---------------|-------------|
 | Função | Avaliação do protótipo para modelagem personalizada do produto |
-| Atores | Cliente e Engenheiro/Designer |
-| Pré-condição | Pedido com status de produto recebido pelo cliente |
-| Pós-condição | Notificação ao setor de produção de Protótipo aprovado |
-| Fluxo Principal |  <p> 1. O Engenheiro/Designer faz upload do protótipo no Sistema 2.	O Sistema envia o protótipo de peças customizadas ao cliente <p> 3.	O Cliente recebe design do protótipo feito pelo Engenheiro/Designer <p> 4.	O Cliente avalia o protótipo <p> 5.	Cliente solicita as alterações ao Engenheiro/Designer para que o mesmo atenda suas demandas <p> 6.   O Sistema envia solicitação de alterações ao Engenheiro/Designer <p> 7. O Engenheiro/Designer recebe a avaliação <p> 8. O Engenheiro/Designer realiza as alterações finais da peça customizada e faz upload no Sistema  <p> 9. O Sistema envia protótipo com as alterações para o cliente <p> 9. O Cliente avalia o protótipo com as alterações <p> 10. O Cliente aprova o protótipo <p> 11. O Sistema envia o protótipo para a produção  |
-| Fluxo Alternativo | <p> 10a1. O Cliente solicita novas alterações ao protótipo <p> 10a1.1. Retorna ao passo 5 do Fluxo Principal |
-| Fluxo de Exceção | <p> 4e1. O Cliente não preenche corretamente o formulário de alterações <p> 4e1.1. O Sistema mantem as solicitações escritas do produto como pendente na tela de avaliação
+| Atores | Cliente <p> Engenheiro/Designer |
+| Pré-condição | O Cliente deve ter recebido um protótipo |
+| Pós-condição | Notificação para o Engenheiro/Designer iniciar o processo de produção do pedido personalizado |
+| Fluxo Principal |  <p> 1.	O Cliente recebe design do protótipo feito pelo Engenheiro/Designer pelo Sistema <p> 2.	O Cliente avalia o protótipo e aprova o protótipo <p> 3.   O Sistema envia a confirmação da produção para o Engenheiro/Designer  |
+| Fluxo Alternativo | <p> 2a1.1. O Cliente solicita alterações ao protótipo <p> 2a1.2. Extensão para o caso de uso UC-07 Modificações no Protótipo <p> 3a1.3. Retorna ao passo 1 do Fluxo Principal |
+| Fluxo de Exceção | <p> 2e1.1. O Cliente não aprova e nem solicita modificações no protótipo <p> 2e1.2. O Sistema armazena o protótipo e mantem o status do pedido como pendente |
 
-# UC-06 Avaliar Produto
-| Identificação | UC-06 Avaliar Produto |
+# UC-07 Modificações no Protótipo
+| Identificação | UC-07 Modificações no Protótipo |
+|---------------|-------------|
+| Função | Realização de modificações no protótipo a pedido do Cliente |
+| Atores | Cliente <p> Engenheiro/Designer |
+| Pré-condição | O Cliente deve ter solicitado modificações no protótipo |
+| Pós-condição | Não há |
+| Fluxo Principal |  <p> 1. O Engenheiro/Designer recebe o pedido de alterações do Cliente pelo Sistema <p> 2. O Engenheiro/Designer realiza as alterações finais da peça customizada e faz upload no Sistema  <p> 3. O Sistema envia protótipo com as alterações para o Cliente  |
+| Fluxo Alternativo | Não há |
+| Fluxo de Exceção | <p> 2e1.1.  O Engenheiro/Designer verifica que as alterações não são possíveis, rejeitando as alterações <p> 2e1.2. O Sistema envia uma notificação para o Cliente informando que as modificações não são possíveis |
+
+# UC-08 Acompanhar Entrega
+| Identificação | UC-08 Acompanhar Entrega |
+|---------------|-------------|
+| Função | Possibilitar ao cliente de acompanhar o status do envio do produto até a entrega |
+| Atores | Cliente |
+| Pré-condição | O Cliente necessitar ter comprado um produto / Existe um pedido |
+| Pós-condição | Atualização do status de entrega do pedido do cliente |
+| Fluxo Principal | <p> 1. O Sistema informa o envio da peça ao Cliente, com os dados do envio e a previsão de entrega <p> 2. O Cliente verifica o status do envio <p> 3. O Sistema apresenta ao Cliente o status atual a entrega <p> 4. O Sistema informa a entrega do produto <p> 5. O Cliente confirma a recepção do produto |
+| Fluxo Alternativo | <p> 4a1.1. O Sistema informa que o Cliente não estava na residência na hora da entrega <p> 4a1.2. O Sistema informa ao Cliente que será realizada uma nova tentativa de entrega no endereço de entrega <p> 4a1.3. Retornar ao passo 2 do Fluxo Principal |
+| Fluxo de Exceção | <p> 1e1.1. O Sistema informa ao Cliente que o endereço de entrega não existe <p> 1e1.2. O Sistema informa ao Cliente para trocar o endereço de entrega, mantendo o status de envio como pendente <p> <br> 4e1.1. O Sistema informa ao Cliente que o mesmo não estava na residência na hora da entrega após a terceira tentativa <p> 4e1.2. O Sistema informa ao cliente que o produto ficará armazenado até que o cliente confirme que estará na residência para receber o produto |
+
+# UC-09 Avaliar Produto
+| Identificação | UC-09 Avaliar Produto |
 |---------------|-------------|
 | Função | Avaliação do produto entregue |
 | Atores | Cliente <p> Engenheiro/Designer  |
-| Pré-condição | Produto enviado ao cliente |
-| Pós-condição | Pedido com status de concluído |
-| Fluxo Principal |  <p> 1.	O Sistema notifica o cliente que o produto foi entregue no endereço de destino <p> 2.	O Cliente confirma o recebimento do produto <p> 3.	 O Sistema pede para o cliente avaliar o produto entregue <p> 4.	O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 5.   O Sistema recebe a avaliação do cliente e repassa os comentários ao Engenheiro/Designer |
-| Fluxo Alternativo | <p> 3a1. O Cliente informa que a peça está com defeito <p> 3a1.1. O Sistema repassa a informação para o Engenheiro/Designer <p> 3a1.2. O Engenheiro/Designer recebe a informação e começa a produção de um novo produto para a entrega <p> 3a1.3. Retorna ao passo 1 do Fluxo Principal |
-| Fluxo de Exceção | <p> 1e1. Cliente não recebe a peça final que foi enviada dentro do prazo de entrega. <p> 1e1.1. O Cliente faz a avaliação do não recebimento da peça final <p> 1e1.2. O Sistema envia a avaliação para o Engenheiro/Designer <p> 1e1.3. O Engenheiro/Designer recebem a avaliação e entram em contato com o Sistema de Entrega <p> 1e1.4 O Sistema de Entrega recebe e paga multa de atraso |
+| Pré-condição | O Produto deve ter sido entregue ao cliente |
+| Pós-condição | A avaliação é postada nas avaliações dos produtos |
+| Fluxo Principal |  <p> 1. O Cliente confirma o recebimento do produto <p> 2. O Sistema pede para o Cliente avaliar o produto entregue <p> 3. O Cliente informa a qualidade da peça produzida, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (5 estrelas) <p> 4. O Sistema recebe a avaliação do Cliente e repassa os comentários ao Engenheiro/Designer |
+| Fluxo Alternativo | <p> 3a1.1. O Cliente informa que a peça está com defeito <p> 3a1.2. O Sistema repassa a informação para o Engenheiro/Designer para realizar a nova produção do produto <p> 3a1.3. Extensão para o caso de uso UC-08 Acompanhar Entrega |
+| Fluxo de Exceção | <p> 1e1.1. O Cliente não recebe a peça final que foi enviada dentro do prazo de entrega. <p> 1e1.2. O Cliente faz a avaliação do não recebimento da peça final <p> 1e1.3. O Sistema envia a avaliação para o Engenheiro/Designer para realizar uma nova produção e entrega do produto <p> <br> 3e1.1. O Cliente não faz a avaliação do produto <p> 3e1.2. O Sistema finaliza o pedido sem avaliação|
 
-# UC-07 Acompanhar Entrega
-| Identificação | UC-07 Acompanhar Entrega |
-|---------------|-------------|
-| Função | Possibilitar ao cliente de acompanhar o status do envio do produto até a entrega |
-| Atores | Cliente <p> Sistema de Entrega |
-| Pré-condição | O Cliente necessitar ter comprado um produto / Existe um pedido |
-| Pós-condição | Atualização do status de pedido do cliente |
-| Fluxo Principal | <p> 1.	O Sistema informa o envio da peça ao cliente, com os dados do envio e a previsão de entrega <p> 2.	O Cliente verifica o status do envio <p> 3.	O Sistema de entrega envia o status do envio ao Sistema <p> 4.	O Sistema apresenta ao cliente o status atual a entrega <p> 5.	O Sistema de entrega informa a entrega do produto <p> 6.	O Sistema informa ao cliente que o produto foi entregue <p> 7.	O Cliente confirma a recepção do produto |
-| Fluxo Alternativo | <p> 5a1. O Sistema de entrega informa que o cliente não estava na residência na hora da entrega <p> 5a1.1. O Sistema informa ao cliente que será realizada uma nova tentativa de entrega à residência do cliente <p> 5a1.2. Retornar ao passo 4 do Fluxo Principal |
-| Fluxo de Exceção | <p> 3e1. O Sistema de entrega informa que o endereço de entrega não existe <p> 3e1.1. O Sistema informa ao usuário para trocar o endereço de entrega, mantendo o status de envio como pendente <p> <br> <p> 5e1. O Sistema de entrega informa que o cliente não estava na residência na hora da entrega após a terceira tentativa <p> 5e1.1. O Sistema informa ao cliente que o produto ficará armazenado até que o cliente confirme que estará na residência para receber o produto |
 
 
 
